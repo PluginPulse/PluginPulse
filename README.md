@@ -7,6 +7,8 @@
 [![No client mods](https://img.shields.io/badge/Client_mods-None_needed-2ea043?style=for-the-badge)](https://pluginpulse.tebex.store)
 [![Shop on Tebex](https://img.shields.io/badge/Shop_on-Tebex-00b2ff?style=for-the-badge)](https://pluginpulse.tebex.store)
 [![Watch on YouTube](https://img.shields.io/badge/Watch_on-YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@PluginPulseMC)
+[![Join the Discord](https://img.shields.io/badge/Join_the-Discord-5865f2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/7ruRcW3Rma)
+[![Reddit](https://img.shields.io/badge/Follow_on-Reddit-ff4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/PluginPulse26MC)
 
 **PluginPulse makes Minecraft server plugins for Paper (Java Edition) that your players can use with the normal vanilla client.** No mods, no launchers, nothing for players to install. A mech suit with flight, a lightning shield, a structure finder, a death and grave system, extraction runs beyond the world border, and a boss plugin where Herobrine fights on your side. Every plugin is tested in a real Minecraft client before release.
 
@@ -131,6 +133,6 @@ Works on Paper servers. Tested on Paper 26.3.
 
 ---
 
-**🛒 Shop:** [pluginpulse.tebex.store](https://pluginpulse.tebex.store) · **▶️ Shorts:** [youtube.com/@PluginPulseMC](https://www.youtube.com/@PluginPulseMC)
+**🛒 Shop:** [pluginpulse.tebex.store](https://pluginpulse.tebex.store) · **▶️ Shorts:** [youtube.com/@PluginPulseMC](https://www.youtube.com/@PluginPulseMC) · **💬 Discord:** [discord.gg/7ruRcW3Rma](https://discord.gg/7ruRcW3Rma) · **Reddit:** [u/PluginPulse26MC](https://www.reddit.com/user/PluginPulse26MC)
 
 *Minecraft plugins · Paper plugins · Minecraft server plugins · Minecraft boss plugin · Minecraft death plugin · Structure finder plugin*
