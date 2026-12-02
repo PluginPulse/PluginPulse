@@ -10,7 +10,7 @@
 [![Join the Discord](https://img.shields.io/badge/Join_the-Discord-5865f2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/7ruRcW3Rma)
 [![Reddit](https://img.shields.io/badge/Follow_on-Reddit-ff4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/PluginPulse26MC)
 
-**PluginPulse makes Minecraft server plugins for Paper (Java Edition) that your players can use with the normal vanilla client.** No mods, no launchers, nothing for players to install. A mech suit with flight, a lightning shield, a structure finder, a death and grave system, extraction runs beyond the world border, and a boss plugin where Herobrine fights on your side. Every plugin is tested in a real Minecraft client before release.
+**PluginPulse makes Minecraft server plugins for Paper (Java Edition) that your players can use with the normal vanilla client.** No mods, no launchers, nothing for players to install. A mech suit with flight, a lightning shield, a structure finder, a death and grave system, extraction runs beyond the world border, a boss plugin where Herobrine fights on your side, and an auction house where Java and Bedrock players trade together. Every plugin is tested in a real Minecraft client before release.
 
 ## 🧭 All Plugins
 
@@ -22,6 +22,7 @@
 | 👻 [Ghost Mode](#-ghost-mode-minecraft-death-and-graves-plugin) | Death plugin: ghost run back to your grave | $7.99 |
 | 🎒 [Border Expeditions](#-border-expeditions-minecraft-extraction-loot-plugin) | Timed loot and extraction runs | $7.99 |
 | 🔥 [Herobrine Ally](#-herobrine-ally-minecraft-boss-fight-plugin) | Boss plugin: Herobrine fights with you | $7.99 |
+| 💰 [PluginMarket](#-pluginmarket-minecraft-auction-house-plugin-for-java-and-bedrock) | Auction house with anti-snipe and Bedrock forms | $7.99 |
 
 ---
 
@@ -115,6 +116,21 @@
 
 ---
 
+## 💰 PluginMarket: Minecraft Auction House Plugin for Java and Bedrock
+
+### 8 seconds left? A last-second bid pushes the timer back. No more sniping.
+
+![PluginMarket Minecraft auction house plugin: an auction ends in 8 seconds, a last-second bid is placed and the timer jumps back to 26 seconds](img/pluginmarket.gif)
+
+- **Auctions with bids and buy-now listings,** categories, search and sorting.
+- **Anti-snipe:** a late bid pushes the end time back out to 30 seconds. **Outbid?** Your money comes straight back.
+- **Bedrock native forms** with Geyser + Floodgate. Java players get a 54-slot chest menu.
+- **Collection bin, listing fee and sales tax, admin log,** and **MySQL network mode** for one auction house across servers. Free Lite version too.
+
+**$7.99** · [![Get it on Tebex](https://img.shields.io/badge/Get_it_on-Tebex-00b2ff?style=for-the-badge)](https://pluginpulse.tebex.store/package/7851117) [![Watch on YouTube](https://img.shields.io/badge/Watch_on-YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@PluginPulseMC)
+
+---
+
 ## 💡 Why PluginPulse
 
 - **Vanilla client:** players join with normal Minecraft Java. Nothing to download or install.
@@ -127,7 +143,8 @@
 1. Buy the plugin on [pluginpulse.tebex.store](https://pluginpulse.tebex.store) and download the .jar file.
 2. Drop the .jar into your server's **/plugins** folder.
 3. Restart the server. The plugin creates its config.yml on first start.
-4. Titan Mech Suit and Electric Forcefield Shield send their own resource pack from a small built-in web server: open port 8165 (Titan) or 8164 (Forcefield) on your host.
+4. PluginMarket also needs Vault and any economy plugin.
+5. Titan Mech Suit and Electric Forcefield Shield send their own resource pack from a small built-in web server: open port 8165 (Titan) or 8164 (Forcefield) on your host.
 
 Works on Paper servers. Tested on Paper 26.3.
 
@@ -135,4 +152,4 @@ Works on Paper servers. Tested on Paper 26.3.
 
 **🛒 Shop:** [pluginpulse.tebex.store](https://pluginpulse.tebex.store) · **▶️ Shorts:** [youtube.com/@PluginPulseMC](https://www.youtube.com/@PluginPulseMC) · **💬 Discord:** [discord.gg/7ruRcW3Rma](https://discord.gg/7ruRcW3Rma) · **Reddit:** [u/PluginPulse26MC](https://www.reddit.com/user/PluginPulse26MC)
 
-*Minecraft plugins · Paper plugins · Minecraft server plugins · Minecraft boss plugin · Minecraft death plugin · Structure finder plugin*
+*Minecraft plugins · Paper plugins · Minecraft server plugins · Minecraft auction house plugin · Minecraft boss plugin · Minecraft death plugin · Structure finder plugin*
