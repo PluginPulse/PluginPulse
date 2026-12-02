@@ -82,7 +82,7 @@
 - **Arrow and distance** to the grave on the action bar. Run out of time and the items drop at the grave.
 - **Fair rules:** ghosts can't be hurt, can't pick up items and can't use /home or /spawn.
 
-**$7.99** · [![Get it on Tebex](https://img.shields.io/badge/Get_it_on-Tebex-00b2ff?style=for-the-badge)](https://pluginpulse.tebex.store) [![Watch the Short](https://img.shields.io/badge/Watch_the-Short-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/shorts/1e9KvNZr_FM)
+**$7.99** · [![Get it on Tebex](https://img.shields.io/badge/Get_it_on-Tebex-00b2ff?style=for-the-badge)](https://pluginpulse.tebex.store) [![Watch on YouTube](https://img.shields.io/badge/Watch_on-YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@PluginPulseMC)
 
 ---
 
