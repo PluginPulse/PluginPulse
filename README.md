@@ -23,6 +23,7 @@
 | 🎒 [Border Expeditions](#-border-expeditions-minecraft-extraction-loot-plugin) | Timed loot and extraction runs | $7.99 |
 | 🔥 [Herobrine Ally](#-herobrine-ally-minecraft-boss-fight-plugin) | Boss plugin: Herobrine fights with you | $7.99 |
 | 💰 [PluginMarket](#-pluginmarket-minecraft-auction-house-plugin-for-java-and-bedrock) | Auction house with anti-snipe and Bedrock forms | $7.99 |
+| 🏕️ [Bandit Camps](#%EF%B8%8F-bandit-camps-free-minecraft-bandit-camp-plugin) | Bandit crews take over the 26.3 Abandoned Camps | **FREE** |
 
 ---
 
@@ -131,6 +132,21 @@
 
 ---
 
+## 🏕️ Bandit Camps: Free Minecraft Bandit Camp Plugin
+
+### The new 26.3 Abandoned Camps aren't abandoned anymore.
+
+![Bandit Camps free Minecraft plugin: the camp chest is LOCKED until the bandit crew is dead, then CAMP CLEARED and the loot unlocks](img/bandit-camps.gif)
+
+- **Bandit crews move into real 26.3 Abandoned Camps** in your world: 3 Bandits, 2 Bandit Archers and a bigger **Bandit Boss**.
+- **Locked loot:** the camp chest stays LOCKED until the whole crew is dead. A boss bar and a floating sign count them down.
+- **Camp cleared:** the chest unlocks with extra loot, and the bandits come back after 3 in-game days.
+- **Night thieves:** a glowing Bandit Thief steals 1 item and runs back to camp. Catch him to get it back. Stolen items are never lost.
+
+**FREE** · [![Download free on CurseForge](https://img.shields.io/badge/Download_free_on-CurseForge-f16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/bukkit-plugins/bandit-camps) [![Watch on YouTube](https://img.shields.io/badge/Watch_on-YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@PluginPulseMC)
+
+---
+
 ## 💡 Why PluginPulse
 
 - **Vanilla client:** players join with normal Minecraft Java. Nothing to download or install.
@@ -140,7 +156,7 @@
 
 ## 📦 How to Install
 
-1. Buy the plugin on [pluginpulse.tebex.store](https://pluginpulse.tebex.store) and download the .jar file.
+1. Buy the plugin on [pluginpulse.tebex.store](https://pluginpulse.tebex.store) and download the .jar file. Bandit Camps is free: download it from [CurseForge](https://www.curseforge.com/minecraft/bukkit-plugins/bandit-camps).
 2. Drop the .jar into your server's **/plugins** folder.
 3. Restart the server. The plugin creates its config.yml on first start.
 4. PluginMarket also needs Vault and any economy plugin.
@@ -152,4 +168,4 @@ Works on Paper servers. Tested on Paper 26.3.
 
 **🛒 Shop:** [pluginpulse.tebex.store](https://pluginpulse.tebex.store) · **▶️ Shorts:** [youtube.com/@PluginPulseMC](https://www.youtube.com/@PluginPulseMC) · **💬 Discord:** [discord.gg/7ruRcW3Rma](https://discord.gg/7ruRcW3Rma) · **Reddit:** [u/PluginPulse26MC](https://www.reddit.com/user/PluginPulse26MC)
 
-*Minecraft plugins · Paper plugins · Minecraft server plugins · Minecraft auction house plugin · Minecraft boss plugin · Minecraft death plugin · Structure finder plugin*
+*Minecraft plugins · Paper plugins · Minecraft server plugins · Minecraft auction house plugin · Minecraft bandit camp plugin · Minecraft boss plugin · Minecraft death plugin · Structure finder plugin*
