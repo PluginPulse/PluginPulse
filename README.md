@@ -24,6 +24,7 @@
 | 🔥 [Herobrine Ally](#-herobrine-ally-minecraft-boss-fight-plugin) | Boss plugin: Herobrine fights with you | $7.99 |
 | 💰 [PluginMarket](#-pluginmarket-minecraft-auction-house-plugin-for-java-and-bedrock) | Auction house with anti-snipe and Bedrock forms | $7.99 |
 | 🏕️ [Bandit Camps](#%EF%B8%8F-bandit-camps-free-minecraft-bandit-camp-plugin) | Bandit crews take over the 26.3 Abandoned Camps | **FREE** |
+| 🎯 [Bandit Bounties](#-bandit-bounties-minecraft-bounty-hunting-plugin) | Wanted Boards and named outlaw bosses to hunt | $4.99 launch price (regular $7.99) |
 
 ---
 
@@ -144,6 +145,21 @@
 - **Night thieves:** a glowing Bandit Thief steals 1 item and runs back to camp. Catch him to get it back. Stolen items are never lost.
 
 **FREE** · [![Download free on CurseForge](https://img.shields.io/badge/Download_free_on-CurseForge-f16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/bukkit-plugins/bandit-camps) [![Watch on YouTube](https://img.shields.io/badge/Watch_on-YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@PluginPulseMC)
+
+---
+
+## 🎯 Bandit Bounties: Minecraft Bounty Hunting Plugin
+
+### Wanted Boards in every village. Named outlaws. 64 emeralds on their heads.
+
+![Bandit Bounties Minecraft plugin: take a Legendary bounty at the Wanted Board, find The Ash King at his Bandit Camp, BOUNTY COMPLETE, hand in the token and rank up to Legend](img/bandit-bounties.gif)
+
+- **Wanted Boards** appear next to the bell in new villages (or place one with /bounties board) and post **3 bounties every day**.
+- **Named outlaw leaders** with a boss bar wait at the nearest Bandit Camp: **Common, Rare and Legendary**, with traits like **Firestarter** and **Archer King**.
+- **Tracker arrow** to your outlaw, **Bounty Tokens** to hand in for emeralds or money (Vault), **party sharing** and **hunter ranks** up to Legend.
+- Needs the free Bandit Camps plugin (included in the download).
+
+**$4.99 launch price** (regular $7.99) · [![Get it on Tebex](https://img.shields.io/badge/Get_it_on-Tebex-00b2ff?style=for-the-badge)](https://pluginpulse.tebex.store/package/7852271) [![Watch on YouTube](https://img.shields.io/badge/Watch_on-YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@PluginPulseMC)
 
 ---
 
